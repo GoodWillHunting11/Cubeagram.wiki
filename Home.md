@@ -1,4 +1,4 @@
-Welcome to the Cubeagram wiki!
+## Welcome to the Cubeagram wiki!
 
 Cubeagram is a clone of Instagram for all things Rubik's cube related.
 
