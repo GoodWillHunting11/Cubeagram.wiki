@@ -9,6 +9,7 @@ const rootReducer = combineReducers({
     likes: likesReducer,
     followers: followersReducer, 
 });
+```
 
 ## Session
 ```
