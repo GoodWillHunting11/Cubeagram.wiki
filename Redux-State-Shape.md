@@ -38,3 +38,91 @@ users = {
         usersList: [{...}, {...}, {...}] //["userA", "userB", ect.]
     },
 ```
+
+## Posts
+```
+posts = {
+    posts: {
+      1: {
+        id: 1,
+        userId: 3,
+        imageUrl: "example1.png",
+        body: "content",
+        createdAt: Feb 08 06:59:32,
+        updatedAt: Feb 08 06:59:32
+      },
+      2: {
+        id: 2,
+        userId: 6,
+        imageUrl: "example2.png",
+        body: "content",
+        createdAt: Feb 14 09:19:22,
+        updatedAt: Feb 14 09:19:22
+       }
+    },,
+        postList: [{...}, {...}, {...}] //["post", "post2", ect.]
+    }
+```
+
+## Comments
+```
+comments = {
+    comments: {
+      1: {
+        id: 1,
+        userId: 3,
+        postId: 1,
+        body: "content",
+        createdAt: Feb 14 09:19:22,
+        updatedAt: Feb 14 09:19:22
+      },
+      2: {
+        id: 2,
+        userId: 6,
+        postId: 2,
+        body: "content",
+        createdAt: Feb 14 09:19:22,
+        updatedAt: Feb 14 09:19:22
+       }
+    },
+        commentList: [{...}, {...}, {...}] //["comment", "comment2", ect.]
+    }
+```
+
+## Likes
+```
+likes = {
+    likes: {
+      1: {
+        id: 1,
+        userId: 3,
+        postId: 4,
+      },
+      2: {
+        id: 2,
+        userId: 6,
+        postId: 7,
+       }
+    },
+        likeList: [{...}, {...}, {...}] //["like", "like2", ect.]
+    }
+```
+
+## Followers
+```
+followers = {
+    followers: {
+      1: {
+        id: 1,
+        userId: 3,
+        followerId: 1,
+      },
+      2: {
+        id: 2,
+        userId: 3,
+        followerId: 2,
+       }
+    },
+         followerList: [{...}, {...}, {...}] //["follower", "follower2", ect.]
+    }
+```
