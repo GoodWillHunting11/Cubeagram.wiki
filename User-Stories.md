@@ -37,12 +37,16 @@
 
 - As a logged in user, I would like to create a new post with an Image and a Caption.
     * So that I can share my interests and other users can view, comment, and like my post
+- When I try to fill out the form with an invalid image URL or a caption  with less than 3 characters
+    * Then I will see error messages for the incorrect field("Invalid Image URL", "Caption must be at least 3 characters")
 
 - As a logged in user, I would like to be directed to my home feed with my newly created post displayed at the top of the feed.
     * So that I can view my newly created post and edit or delete the post if I'd like to.
 
 - As a logged in user, I want to be able to edit a post I created.
     * So that I can edit my caption if I didn't like what I originally put.
+- When I try to fill out the form with a caption less than 3 characters.
+    * Then I will see an error message for an invalid caption("Caption must be at least 3 characters")
 
 - As a logged in user, I want to be able to delete a post I've created.
 
@@ -53,10 +57,14 @@
 
 - As a logged in user, I want to be able to comment on posts.
     * So that I can share my thoughts about a specific post.
+- When I try to fill out the comment form with a comment less than 3 characters.
+    * Then I will see an error message "Comment must be at least 3 characters."
 
 - As a logged in user, I want to be able to edit my comment on a post.
    * So I can fix typos I may have made in my comment.
    * And so that I can alter my comment in the event my thoughts change about the post.
+- When I try to fill out the comment form with a comment less than 3 characters.
+    * Then I will see an error message "Comment must be at least 3 characters."
 
 - As a logged in user, I want to be able to delete my comment on a post.
 
@@ -64,9 +72,11 @@
 
 - As a logged in user, I would like to be able to search for other users by username.
    * So that I can find new friends
+- I don't want to be able to click the search button if nothing has been filled out in the search bar. 
 
 - As a logged in user, I would like to be able to search for posts by caption.
     * So that I can find posts relevant to what I want to see.
+- I don't want to be able to click the search button if nothing has been filled out in the search bar. 
 
 ### Likes(Stretch Goal)
 
