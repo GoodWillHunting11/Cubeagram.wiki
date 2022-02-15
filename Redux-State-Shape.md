@@ -1,5 +1,6 @@
 ## Slices of State
-```const rootReducer = combineReducers({
+```
+const rootReducer = combineReducers({
     session: sessionReducer,
     posts: postsReducer,
     comments: commentsReducer,
