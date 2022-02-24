@@ -17,17 +17,17 @@
 * logged in users can edit or delete comments they created.
 * logged in users can comment on posts.
 
-## 5. Search
-* Logged in users can search for users or posts using a search bar.
-
-## 6. Production README
+## 5. Production README
 * Link to the live site.
 * Starting up the development environment.
 * Explanation of what the app is about and what it does.
 
-## 7. Likes(Stretch Goal)
+## 6. Likes(Stretch Goal)
 * Logged in users can like and unlike posts.
 * A like count will be displayed for each post and update.
 
-## 8. Followers(Stretch Goal)
+## 7. Followers(Stretch Goal)
 * Logged in users will be able to follow and unfollow other users.
+
+## 8. Search(Stretch Goal)
+* Logged in users can search for users or posts using a search bar.
