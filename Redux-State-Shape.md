@@ -5,8 +5,8 @@ const rootReducer = combineReducers({
     users: usersReducer,
     posts: postsReducer,
     comments: commentsReducer,
-    likes: likesReducer,
-    followers: followersReducer, 
+    likes(bonus): likesReducer,
+    followers(bonus): followersReducer, 
 });
 ```
 
@@ -89,7 +89,7 @@ comments = {
     }
 ```
 
-## Likes
+## Likes(bonus)
 ```
 likes = {
     likes: {
@@ -108,7 +108,7 @@ likes = {
     }
 ```
 
-## Followers
+## Followers(bonus)
 ```
 followers = {
     followers: {
