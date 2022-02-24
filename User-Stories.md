@@ -29,24 +29,23 @@
 
 ### User Home Feed
 
-- As a logged in user, I would like to have a navigation bar
-     * So that I can navigate to my profile, make a post, logout, or search for other users and posts.
-- As a logged in user, I would like to have a feed of posts displayed that I can view, like, and comment on.
+- As a logged in user, I would like to have a navigation bar.
+     * So that I can navigate to my profile, make a post, or logout.
+- As a logged in user, I would like to have a feed of posts displayed that I can view and comment on.
 
 ### Posts (CRUD)
 
 - As a logged in user, I would like to create a new post with an Image and a Caption.
-    * So that I can share my interests and other users can view, comment, and like my post
-- When I try to fill out the form with an invalid image URL or a caption  with less than 3 characters
-    * Then I will see error messages for the incorrect field("Invalid Image URL", "Caption must be at least 3 characters")
+    * So that I can share my interests and other users can view and comment on my post.
+- When I try to fill out the form with an invalid image URL
+    * Then I will see an error message for the incorrect field("Please Provide a Valid Image URL")
 
 - As a logged in user, I would like to be directed to my home feed with my newly created post displayed at the top of the feed.
     * So that I can view my newly created post and edit or delete the post if I'd like to.
 
 - As a logged in user, I want to be able to edit a post I created.
     * So that I can edit my caption if I didn't like what I originally put.
-- When I try to fill out the form with a caption less than 3 characters.
-    * Then I will see an error message for an invalid caption("Caption must be at least 3 characters")
+- I would like for the caption field to be optional.
 
 - As a logged in user, I want to be able to delete a post I've created.
 
@@ -63,12 +62,19 @@
 - As a logged in user, I want to be able to edit my comment on a post.
    * So I can fix typos I may have made in my comment.
    * And so that I can alter my comment in the event my thoughts change about the post.
-- When I try to fill out the comment form with a comment less than 3 characters.
-    * Then I will see an error message "Comment must be at least 3 characters."
+- When I try to submit the comment form with nothing entered into the field.
+    * Then I will see an error message "Field Required."
 
 - As a logged in user, I want to be able to delete my comment on a post.
 
-### Search
+### User Page
+
+- As a logged in user, I would like to be able to view my profile page.
+    * So that I can view all the posts that I have made.
+- As a logged in user, I would like to be able to view other user's profile page.
+    * So that I can view all the posts that they have made.
+
+### Search(Stretch Goal)
 
 - As a logged in user, I would like to be able to search for other users by username.
    * So that I can find new friends
@@ -76,7 +82,8 @@
 
 - As a logged in user, I would like to be able to search for posts by caption.
     * So that I can find posts relevant to what I want to see.
-- I don't want to be able to click the search button if nothing has been filled out in the search bar. 
+- I don't want to be able to click the search button if nothing has been filled out in the search bar.
+
 
 ### Likes(Stretch Goal)
 
