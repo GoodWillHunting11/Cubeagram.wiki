@@ -56,8 +56,8 @@
 
 - As a logged in user, I want to be able to comment on posts.
     * So that I can share my thoughts about a specific post.
-- When I try to fill out the comment form with a comment less than 3 characters.
-    * Then I will see an error message "Comment must be at least 3 characters."
+- When I try to submit the comment form with nothing entered into the field.
+    * Then I will see an error message "Field Required."
 
 - As a logged in user, I want to be able to edit my comment on a post.
    * So I can fix typos I may have made in my comment.
