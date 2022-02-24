@@ -3,7 +3,7 @@
 | Column Name    | Datatype      | Constraints      |
 |----------------|---------------|------------------|
 | id             | INTEGER       | PK, NOT NULL     |
-| username       | VARCHAR(50)   | NOT NULL, UNIQUE |
+| username       | VARCHAR(40)   | NOT NULL, UNIQUE |
 | email          | VARCHAR(255)  | NOT NULL, UNIQUE |
 | imageUrl       | VARCHAR(255)  | NOT NULL         |
 | hashedPassword | VARCHAR       | NOT NULL         |
@@ -36,7 +36,7 @@
 * userId references users
 * postId references posts
 
-## Likes
+## Likes(Bonus)
 
 | column name | data type | details       |
 |-------------|-----------|---------------|
@@ -50,7 +50,7 @@
 * postId references posts
 * commentId references comments 
 
-## Followers
+## Followers(Bonus)
 | column name | data type | details       |
 |-------------|-----------|---------------|
 | id          | INTEGER   | PK, NOT NULL  |
