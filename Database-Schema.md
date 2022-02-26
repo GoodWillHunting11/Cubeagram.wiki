@@ -3,7 +3,7 @@
 | Column Name    | Datatype      | Constraints      |
 |----------------|---------------|------------------|
 | id             | INTEGER       | PK, NOT NULL     |
-| username       | VARCHAR(40)   | NOT NULL, UNIQUE |
+| username       | VARCHAR(30)   | NOT NULL, UNIQUE |
 | email          | VARCHAR(255)  | NOT NULL, UNIQUE |
 | imageUrl       | VARCHAR(255)  | NOT NULL         |
 | hashedPassword | VARCHAR       | NOT NULL         |
